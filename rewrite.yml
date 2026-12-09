@@ -8,10 +8,10 @@ recipeList:
       value: 4.16.2
   - org.openrewrite.maven.AddProperty:
       key: camel-community-version
-      value: 4.22.1
+      value: 4.22.3
   - org.openrewrite.maven.AddProperty:
       key: camel-spring-boot-community.version
-      value: 4.22.1
+      value: 4.22.3
   - org.openrewrite.maven.AddProperty:
       key: camel-sap.version
       value: 4.22.3-SNAPSHOT
@@ -23,7 +23,7 @@ recipeList:
       value: 4.1.1-SNAPSHOT
   - org.openrewrite.maven.AddProperty:
       key: camel-kamelets-version
-      value: 4.22.1
+      value: 4.22.3-SNAPSHOT
   - org.openrewrite.maven.AddProperty:
       key: cyclonedx-maven-plugin-version
       value: 2.9.1

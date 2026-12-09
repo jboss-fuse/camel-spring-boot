@@ -140,7 +140,7 @@
         <!-- spring-boot-version is now maintained in camel/parent/pom.xml https://github.com/apache/camel/blob/main/parent/pom.xml#L484 -->
 
         <!-- Camel target version -->
-        <camel-version>4.22.3</camel-version>
+        <camel-version>4.22.3-SNAPSHOT</camel-version>
 
         <!-- versions -->
         <avro-version>1.12.0</avro-version>
@@ -336,7 +336,7 @@
           <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-package-maven-plugin</artifactId>
-            <version>4.22.1</version>
+            <version>${camel-community-version}</version>
           </dependency>
           <dependency>
             <groupId>com.google.guava</groupId>
@@ -617,7 +617,7 @@
         <profile>
             <id>dev</id>
             <properties>
-                <camel-version>4.22.3</camel-version>
+                <camel-version>4.22.3-SNAPSHOT</camel-version>
             </properties>
         </profile>
 
