@@ -228,6 +228,12 @@ public class BomDependenciesGeneratorMojo extends AbstractMojo {
                 } else if (sourcesJar) {
                     getLog().debug(dep + " source-jar excluded from BOM");
                 } else {
+                    if ("org.fusesource".equals(dep.getGroupId())
+                            && ("camel-cics-starter".equals(dep.getArtifactId())
+                                || "camel-sap-starter".equals(dep.getArtifactId()))) {
+                        dep = dep.clone();
+                        dep.setVersion("${project.version}");
+                    }
                     outDependencies.add(dep);
                 }
             } else {

@@ -11,7 +11,7 @@
     "supportLevel": "Stable",
     "groupId": "org.apache.camel.springboot",
     "artifactId": "camel-ibm-cos-starter",
-    "version": "4.22.1",
+    "version": "4.22.3",
     "scheme": "ibm-cos",
     "extendsScheme": "",
     "syntax": "ibm-cos:bucketName",
