@@ -152,6 +152,13 @@
                 <version>${jsch-version}</version>
             </dependency>
 
+            <!-- Override commons-codec from Spring Boot dependency management -->
+            <dependency>
+                <groupId>commons-codec</groupId>
+                <artifactId>commons-codec</artifactId>
+                <version>${commons-codec-version}</version>
+            </dependency>
+
             <!-- Overrides undertow-core/servlet since SB is using an older version -->
             <dependency>
                 <groupId>io.undertow</groupId>
