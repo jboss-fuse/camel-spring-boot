@@ -627,6 +627,12 @@
                 <artifactId>bcprov-jdk18on</artifactId>
                 <version>${bouncycastle-version}</version>
             </dependency>
+            <!-- JNATS 2.25.3 brings bcprov-lts8on 2.73.10. Remove this override once JNATS brings 2.73.14 or newer. -->
+            <dependency>
+                <groupId>org.bouncycastle</groupId>
+                <artifactId>bcprov-lts8on</artifactId>
+                <version>${bouncycastle-lts-version}</version>
+            </dependency>
 
             <dependency>
                 <groupId>org.jasypt</groupId>
