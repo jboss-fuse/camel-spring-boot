@@ -105,6 +105,7 @@
     <camel-cics.version>4.22.3-SNAPSHOT</camel-cics.version>
     <camel-community-version>4.22.3</camel-community-version>
     <camel-kamelets-version>4.22.3-SNAPSHOT</camel-kamelets-version>
+    <camel-package-maven-plugin-version>4.22.3</camel-package-maven-plugin-version>
     <camel-sap.version>4.22.3-SNAPSHOT</camel-sap.version>
     <camel-spring-boot-community.version>4.22.3</camel-spring-boot-community.version>
     <cq-plugin.version>4.16.2</cq-plugin.version>
@@ -371,7 +372,7 @@
           <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-package-maven-plugin</artifactId>
-            <version>${camel-community-version}</version>
+            <version>${camel-package-maven-plugin-version}</version>
           </dependency>
           <dependency>
             <groupId>com.google.guava</groupId>
