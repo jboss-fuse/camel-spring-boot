@@ -416,11 +416,13 @@
                 <scope>import</scope>
             </dependency>
 
-            <!-- Override for reactor-netty-http -->
+            <!-- Keep the Reactor modules on the Netty 4.1-compatible release train. -->
             <dependency>
-                <groupId>io.projectreactor.netty</groupId>
-                <artifactId>reactor-netty-http</artifactId>
-                <version>${reactor-netty-version}</version>
+                <groupId>io.projectreactor</groupId>
+                <artifactId>reactor-bom</artifactId>
+                <version>${reactor-bom-version}</version>
+                <type>pom</type>
+                <scope>import</scope>
             </dependency>
 
             <dependency>
